@@ -24,6 +24,8 @@
 
 → 구조와 운영 방식은 [PROJECTS.md](PROJECTS.md)
 
+→ 장면별 화면(엔드밀 3D 교육자료 · 도서·스크랩·임베드 자료실 · 팀별 대시보드 · 다중지표 분석)은 [SCREENS.md](SCREENS.md#hsmnt)
+
 ### 🎮 AI Bunker · 개인 서비스
 
 갤러리·블로그·일기·지도·타자 연습·리듬 게임·심리 검사까지, 25개+ 기능을 한 앱에 담았습니다.
@@ -31,6 +33,8 @@
 <a href="https://aibunker.kr"><img src="assets/aibunker-scenes.jpg" width="100%" alt="AI Bunker 화면 모음 — 홈, 타자 연습, 리듬 게임, AI 체스, 큐브, 에디토리얼, 갤러리, 지도, 심리 검사" /></a>
 
 [aibunker.kr](https://aibunker.kr) · [타자 연습 해 보기](https://aibunker.kr/typing)
+
+→ 갤러리 15종 · CCTV · 타자 연습 장면별 화면은 [SCREENS.md](SCREENS.md#ai-bunker)
 
 ### 🧪 그 밖에
 
